@@ -1,7 +1,7 @@
-# SG Deals Report — 2026-12-01
+# SG Deals Report — 2026-12-02
 
-Generated at 2026-12-01T15:27:07.389234+00:00
+Generated at 2026-12-02T21:03:56.211832+00:00
 
-## 💻 Tech
-- [Challenger SG: 16 deals detected - $10 OFF, $150 OFF, $30 OFF, $50 OFF, $70 OFF (+2 more)](https://www.challenger.sg/promotions) — score 9 — Challenger SG (site)
+## 🛍 Lifestyle
+- [FairPrice SG: 4.6 (21) add to cart add to cart Add to cart 50% OFF $1.95 $3.90 CocoThumb Fresh Coconut 1 per pack •](https://www.fairprice.com.sg/promotions) — score 4 — FairPrice SG (site)
 
