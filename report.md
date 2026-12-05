@@ -1,7 +1,7 @@
-# SG Deals Report — 2026-12-04
+# SG Deals Report — 2026-12-05
 
-Generated at 2026-12-04T00:42:46.764921+00:00
+Generated at 2026-12-05T07:05:00.742498+00:00
 
 ## 💻 Tech
-- [Challenger SG: 4 deals detected - 3% OFF, 5% OFF](https://www.challenger.sg/promotions) — score 7 — Challenger SG (site)
+- [Challenger SG: 20 deals detected - $100 OFF, $150 OFF, $20 OFF, $40 OFF, $50 OFF (+3 more)](https://www.challenger.sg/promotions) — score 9 — Challenger SG (site)
 
