@@ -1,5 +1,7 @@
-# SG Deals Report — 2026-12-09
+# SG Deals Report — 2026-12-10
 
-Generated at 2026-12-09T10:46:17.643828+00:00
+Generated at 2026-12-10T13:59:40.792944+00:00
 
-No new deals found today.
+## 🍜 F&B
+- [10 Food Deals To Enjoy Before They End In 2026: 1-For-1 Buffets, $34++ High Tea And More](https://sgcheapo.com/10-food-deals-to-enjoy-before-they-end-in-2026-1-for-1-buffets-34-high-tea-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=10-food-deals-to-enjoy-before-they-end-in-2026-1-for-1-buffets-34-high-tea-and-more) — score 4 — SGCheapo
+
