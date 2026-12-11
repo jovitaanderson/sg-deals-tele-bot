@@ -1,7 +1,10 @@
-# SG Deals Report — 2026-12-10
+# SG Deals Report — 2026-12-11
 
-Generated at 2026-12-10T13:59:40.792944+00:00
+Generated at 2026-12-11T14:34:42.982515+00:00
+
+## 💻 Tech
+- [Challenger SG: 32 deals detected - $100 OFF, $110 OFF, $150 OFF, $20 OFF, $30 OFF (+8 more)](https://www.challenger.sg/promotions) — score 4 — Challenger SG (site)
 
 ## 🍜 F&B
-- [10 Food Deals To Enjoy Before They End In 2026: 1-For-1 Buffets, $34++ High Tea And More](https://sgcheapo.com/10-food-deals-to-enjoy-before-they-end-in-2026-1-for-1-buffets-34-high-tea-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=10-food-deals-to-enjoy-before-they-end-in-2026-1-for-1-buffets-34-high-tea-and-more) — score 4 — SGCheapo
+- [IKEA Offers: 7 deals detected - 33% off, 41% off, 46% off, 50% off, 60% off](https://www.ikea.com/sg/en/offers/) — score 4 — IKEA Offers (site)
 
