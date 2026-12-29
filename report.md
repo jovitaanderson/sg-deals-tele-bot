@@ -1,10 +1,7 @@
-# SG Deals Report — 2026-12-28
+# SG Deals Report — 2026-12-29
 
-Generated at 2026-12-28T05:43:45.355624+00:00
-
-## 🎁 Earn a Voucher / Freebies
-- [IKEA: mind Campaigns IKEA Family members enjoy up to 50% off on over 700 SALE products! Good deals run in the](https://www.ikea.com/sg/en/campaigns/) — score 9 — IKEA (site)
+Generated at 2026-12-29T06:43:39.259483+00:00
 
 ## 💻 Tech
-- [Challenger SG: 8 deals detected - $5 OFF, $6 OFF, 3% OFF, 5% OFF](https://www.challenger.sg/promotions) — score 4 — Challenger SG (site)
+- [Challenger SG: 26 deals detected - $12 OFF, $16 OFF, $20 OFF, $30 OFF, $40 OFF (+7 more)](https://www.challenger.sg/promotions) — score 4 — Challenger SG (site)
 
